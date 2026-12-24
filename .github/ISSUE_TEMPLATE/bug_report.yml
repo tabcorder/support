@@ -1,0 +1,60 @@
+name: Report a problem
+description: Something went wrong while recording, editing or saving
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: Issues are public. Please leave out private links, names and recordings.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: Include the exact message, if you saw one, and what you expected instead.
+    validations:
+      required: true
+  - type: dropdown
+    id: where
+    attributes:
+      label: Where did it go wrong?
+      options:
+        - Starting a recording
+        - While recording
+        - Stopping or saving a recording
+        - The editor
+        - Downloading MP3 or WAV
+        - Saved recordings
+        - Settings
+        - Somewhere else
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: How can we make it happen again?
+      placeholder: |
+        1. Open …
+        2. Click …
+  - type: input
+    id: site
+    attributes:
+      label: What site were you recording?
+      placeholder: YouTube, Zoom, Google Meet
+  - type: input
+    id: length
+    attributes:
+      label: Roughly how long was the recording?
+      placeholder: 45 minutes
+  - type: input
+    id: version
+    attributes:
+      label: Tabcorder version
+      description: Filled in when you come from the extension. Otherwise, find it under chrome://extensions.
+    validations:
+      required: true
+  - type: input
+    id: browser
+    attributes:
+      label: Browser and operating system
+      placeholder: Chrome 143 on Windows 11
+    validations:
+      required: true
